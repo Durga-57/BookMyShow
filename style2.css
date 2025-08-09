@@ -1,0 +1,22 @@
+  .custom-badge {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+  .like-btn {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    background-color: black;
+  }
+  body
+  {
+    background-color: black;
+    color: white;
+  }
+  
+
+  

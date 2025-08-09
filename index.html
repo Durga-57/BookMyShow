@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+        <script>
+          function changeText()
+          {
+            document.getElementById("greet").innerHTML="Shows";
+          }
+        </script>
+        <title>
+            BookMyShow
+        </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="body">
+        <nav>
+            <div class="navi" style="display: flex;justify-content:center; padding-top: 10px;">
+                <div class="navi-1">
+                    <h5 style="font-family:Impact;"><a href="index.html" style="text-decoration:none;  color: white;">SHOWS</a></h5>
+                </div>
+                <div class="navi-2">
+                    <h5 style="font-family:Impact"><a href="" style="text-decoration: none;   color: white;">CONCERTS</a></h5>
+                </div>
+                <div class="navi-3">
+                    <h5 style="font-family:Impact;"><a href="index.html" style="text-decoration: none;   color: white;">PLAYS</a></h5>
+                </div>
+                <div class="navi-4">
+                    <h5 style="font-family:Impact;"><a href="" style="text-decoration: none;   color: white;">ACTIVITIES</a></h5>
+                </div>
+            </div>
+        </nav>
+        <div class="d-flex justify-content-center my-4">
+          <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel" style="width: 100%; max-width: 1000px; border-radius: 12px; overflow: hidden;">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="landscape2.jpg" class="d-block w-100" alt="Ad 1" style="height: 250px; object-fit: cover;">
+              </div>
+              <div class="carousel-item">
+                <img src="landscape.jpg" class="d-block w-100" alt="Ad 2" style="height: 250px; object-fit: cover;">
+              </div>
+            </div>
+        
+            <!-- Arrows -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+
+            <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Offcanvas navbar large" style="color: black;">
+              <div class="container-fluid">
+                <a class="navbar-brand" href="#" style="color: white;">bookMyshow</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar2" aria-controls="offcanvasNavbar2" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNavbar2" aria-labelledby="offcanvasNavbar2Label">
+                  <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbar2Label">Offcanvas</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                  </div>
+                  <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                      <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">Login</a>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          Hyderabad
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Bengaluru</a></li>
+                          <li><a class="dropdown-item" href="#">Delhi-NCR</a></li>
+                          <li>
+                            <hr class="dropdown-divider">
+                          </li>
+                          <li><a class="dropdown-item" href="#">Change city</a></li>
+                        </ul>
+                      </li>
+                    </ul>
+                    <form class="d-flex mt-3 mt-lg-0" role="search">
+                      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                      <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </nav>
+        
+
+        <div class="album py-5" ; style="background-color: black;">
+            <div class="container" >
+              <div class="d-flex flex-wrap justify-content-center">
+                <div class="card m-3 " style="width: 280px;">
+                    <img src="show2.webp" class="card-img-top" style="height: 400px; object-fit: cover; " alt="Martian">
+                    <div class="card-body">
+                      <p class="card-text">GLADIATOR II</p>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div class="btn-group">
+                          <button class="btn btn-sm btn-outline-danger">
+                            ❤️9.2
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                          <a href="book1.html" style="text-decoration: none; color: blue;">Book</a>
+                          </button>
+                        </div>
+                        <small class="text-muted">2hrs 45mins</small>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="card m-3" style="width: 280px; display: inline-flex;">
+                    <img src="show2.jpg" class="card-img-top" style="height: 400px; object-fit: cover;" alt="Martian">
+                    <div class="card-body">
+                      <p class="card-text">MARTIAN</p>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div class="btn-group">
+                          <button class="btn btn-sm btn-outline-danger">
+                            ❤️9.8
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                            <a href="book2.html" style="text-decoration: none; color: blue;">Book</a>
+                          </button>
+                        </div>
+                        <small class="text-muted">2hrs 9mins</small>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card m-3" style="width: 280px;  display: inline-flex;">
+                    <img src="show3.webp" class="card-img-top" style="height: 400px; object-fit: cover;" alt="Martian">
+                    <div class="card-body">
+                      <p class="card-text">JOHN WICK CHAPTER: 4</p>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div class="btn-group">
+                          <button class="btn btn-sm btn-outline-danger">
+                            ❤️8.7
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                            <a href="book3.html" style="text-decoration: none; color: blue;">Book</a>
+                          </button>
+                        </div>
+                        <small class="text-muted">3hrs 1min</small>
+                      </div>
+                    </div>
+                  </div>
+        
+                  <div class="card m-3" style="width: 280px; display: inline-flex;">
+                    <img src="show4.webp" class="card-img-top" style="height: 400px; object-fit: cover;" alt="Martian">
+                    <div class="card-body">
+                      <p class="card-text">DUNE 2</p>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div class="btn-group">
+                          <button class="btn btn-sm btn-outline-danger">
+                            ❤️9.0
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                            <a href="book4.html" style="text-decoration: none; color: blue;">Book</a>
+                          </button>
+                        </div>
+                        <small class="text-muted">2hrs 59mins</small>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card m-3" style="width: 280px; display: inline-flex;">
+                    <img src="show1.webp" class="card-img-top" style="height: 400px; object-fit: cover;" alt="Martian">
+                    <div class="card-body">
+                      <p class="card-text">OPPENHEIMER</p>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div class="btn-group">
+                          <button class="btn btn-sm btn-outline-danger">
+                            ❤️9.6
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                            <a href="book5.html" style="text-decoration: none; color: blue;">Book</a>
+                          </button>
+                        </div>
+                        <small class="text-muted">3hrs 21mins</small>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card m-3" style="width: 280px; display: inline-flex;">
+                    <img src="show7.jpg" class="card-img-top" style="height: 400px; object-fit: cover;" alt="Martian">
+                    <div class="card-body">
+                      <p class="card-text">THE KING</p>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div class="btn-group">
+                          <button class="btn btn-sm btn-outline-danger">
+                            ❤️8.6
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                            <a href="book6.html" style="text-decoration: none; color: blue;">Book</a>
+                          </button>
+                        </div>
+                        <small class="text-muted">2hrs 39mins</small>
+                      </div>
+                    </div>
+                  </div>
+        
+                  <div class="card m-3" style="width: 280px; display: inline-flex;">
+                    <img src="show1.avif" class="card-img-top" style="height: 400px; object-fit: cover;" alt="Martian">
+                    <div class="card-body">
+                      <p class="card-text">INTERSTELLAR</p>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div class="btn-group">
+                          <button class="btn btn-sm btn-outline-danger">
+                            ❤️9.2
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                            <a href="book7.html" style="text-decoration: none; color: blue;">Book</a>
+                          </button>
+                        </div>
+                        <small class="text-muted">2hrs 50mins</small>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card m-3" style="width: 280px; display: inline-flex;">
+                    <img src="show6.jpg" class="card-img-top" style="height: 400px; object-fit: cover;" alt="Martian">
+                    <div class="card-body">
+                      <p class="card-text">TOP GUN MAVERICK</p>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div class="btn-group">
+                          <button class="btn btn-sm btn-outline-danger">
+                            ❤️9.4
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                            <a href="book8.html" style="text-decoration: none; color: blue;">Book</a>
+                          </button>
+                        </div>
+                        <small class="text-muted">2hrs 47mins</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+    </body>
+</html>

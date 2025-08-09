@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    // Set a cookie with name, value, and expiry in days
+
+
+
+    // Check cookie on page load
+    function checkCookie() {
+      const user = "username";
+      if (user) {
+        alert("Welcome again " + user);
+      } else {
+        const newUser = prompt("Please enter your name:");
+      }
+    }
+  </script>
+  <body onload="checkCookie()"></body>
+</head>
